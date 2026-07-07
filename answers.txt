@@ -1,0 +1,17 @@
+When I type a website address like google.com and press Enter, my browser first finds the website's IP address using DNS. It then connects to the web server over the internet, sends a request for the webpage, and the server responds by sending back the website's files. Finally, the browser displays the webpage on my screen.
+A client is a device or application that requests services.A server is a computer that provides those services or data.Example of a client,Google Chrome browser.Example of a server: A web server hosting Google's website.
+DNS (Domain Name System) is a service that translates domain names like google.com into IP addresses that computers use to find each other on the internet. We need DNS because it is much easier for people to remember website names than numerical IP addresses.
+DNS (Domain Name System) is a service that translates domain names like google.com into IP addresses that computers use to find each other on the internet. We need DNS because it is much easier for people to remember website names than numerical IP addresses.
+A web server receives HTTP requests and serves static content such as HTML, CSS, images, and JavaScript. An application server processes business logic, interacts with databases, and generates dynamic content. Backend developers work more with application servers because they build the logic that handles user requests, processes data, and communicates with databases.
+The client never communicates directly with the database because it would expose sensitive data and create security risks. The application server acts as a secure middle layer that validates requests, checks permissions, processes business logic, and safely communicates with the database. This improves security, data integrity, and system maintenance.
+A university department page like ug.edu.gh/statistics is more likely to be a static website because it mostly displays information that does not change often. An MTN MoMo account page is a dynamic website because it shows personal account information, balances, and transactions that are different for each user
+
+PART 2
+Client(sends a request)-->DNS(finds the website ip address)-->Firewall(checks and filters the request)-->Load Balancer(sends the request to an available server)-->Webserver(receives the request)-->Application server(processes the request)-->Webserver(send the request)-->Client(displays the webpage)
+
+PART 3
+Q9.Backend developers need to know how to use the command line because many development tasks are faster and easier there. They use it to navigate folders, create and manage files, run programs, use Git, install packages, and manage servers.
+Q10.An absolute path is the full path to a file or folder starting from the root directory Example:C:\Users\Daniella\Documents\answers.txt (Windows)A relative path is the path to a file or folder from your current working directory.Example:
+answers.txt
+Q11.I would tell my friend that File Explorer  is useful for basic file management, but the command line is much faster and more powerful. Many development tools, Git commands and programming frameworks are designed to work from the command line,making it an essential skill for backend developers.
+The ~ (tilde) symbol represents the current user's home directory in the terminal.The $ symbol is the command prompt for a regular user. It shows that the terminal is ready to accept a command.
